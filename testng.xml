@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FullSuite">
+    <test name="API Tests">
+        <classes>
+            <class name="apitests.GetUserTest"/>
+            <class name="apitests.CreateUserTest"/>
+        </classes>
+    </test>
+    <test name="UI Tests">
+        <classes>
+            <class name="seleniumtests.LoginTest"/>
+            <class name="seleniumtests.HomeTest"/>
+        </classes>
+    </test>
+</suite>
